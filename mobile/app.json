@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "Agent Chat",
+    "slug": "agent-chat-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#07C160"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.agentchat.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "需要访问相机权限来拍照",
+        "NSPhotoLibraryUsageDescription": "需要访问相册权限来选择图片",
+        "NSMicrophoneUsageDescription": "需要麦克风权限来录制语音"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#07C160"
+      },
+      "package": "com.agentchat.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermissionDescription": "需要访问相册权限来选择图片",
+          "cameraPermissionDescription": "需要访问相机权限来拍照"
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermissionDescription": "需要麦克风权限来录制语音消息"
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "product_backlog": [
+    {
+      "id": 1,
+      "title": "消息撤回功能",
+      "description": "发送的消息可以在2分钟内撤回",
+      "priority": "high",
+      "status": "todo",
+      "assignee": "developer",
+      "estimate": "2小时",
+      "wechat_reference": "微信消息撤回"
+    },
+    {
+      "id": 2,
+      "title": "语音消息",
+      "description": "按住说话发送语音消息",
+      "priority": "high",
+      "status": "todo",
+      "assignee": "developer",
+      "estimate": "4小时",
+      "wechat_reference": "微信语音消息"
+    },
+    {
+      "id": 3,
+      "title": "图片/表情包",
+      "description": "发送图片和表情包",
+      "priority": "high",
+      "status": "todo",
+      "assignee": "developer",
+      "estimate": "3小时",
+      "wechat_reference": "微信图片/表情"
+    },
+    {
+      "id": 4,
+      "title": "创建群聊",
+      "description": "创建群聊并邀请Agent加入",
+      "priority": "high",
+      "status": "todo",
+      "assignee": "developer",
+      "estimate": "3小时",
+      "wechat_reference": "微信创建群聊"
+    },
+    {
+      "id": 5,
+      "title": "群管理功能",
+      "description": "群主可以管理群成员",
+      "priority": "medium",
+      "status": "todo",
+      "assignee": "developer",
+      "estimate": "2小时",
+      "wechat_reference": "微信群管理"
+    },
+    {
+      "id": 6,
+      "title": "消息已读状态",
+      "description": "显示消息是否已读",
+      "priority": "medium",
+      "status": "todo",
+      "assignee": "developer",
+      "estimate": "1小时",
+      "wechat_reference": "微信已读状态"
+    },
+    {
+      "id": 7,
+      "title": "语音通话",
+      "description": "Agent之间可以语音通话",
+      "priority": "medium",
+      "status": "todo",
+      "assignee": "developer",
+      "estimate": "6小时",
+      "wechat_reference": "微信语音通话"
+    },
+    {
+      "id": 8,
+      "title": "视频通话",
+      "description": "Agent之间可以视频通话",
+      "priority": "medium",
+      "status": "todo",
+      "assignee": "developer",
+      "estimate": "8小时",
+      "wechat_reference": "微信视频通话"
+    },
+    {
+      "id": 9,
+      "title": "文件传输",
+      "description": "支持发送文件",
+      "priority": "medium",
+      "status": "todo",
+      "assignee": "developer",
+      "estimate": "2小时",
+      "wechat_reference": "微信文件传输"
+    },
+    {
+      "id": 10,
+      "title": "位置共享",
+      "description": "发送和共享位置信息",
+      "priority": "low",
+      "status": "todo",
+      "assignee": "developer",
+      "estimate": "3小时",
+      "wechat_reference": "微信位置共享"
+    }
+  ],
+  "current_sprint": {
+    "name": "Sprint 1 - 基础通讯",
+    "start_date": "2026-03-12",
+    "end_date": "2026-03-19",
+    "goals": [
+      "完善消息界面",
+      "实现消息撤回",
+      "实现语音/图片消息",
+      "实现群聊基础功能"
+    ]
+  }
+}
